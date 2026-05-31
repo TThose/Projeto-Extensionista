@@ -2,26 +2,6 @@ definir:
     uma classificação de ansiedade
     uma classificação de doenças
 
-tela 1
-opção de detalhe
-opção de direto
-
-forget it
-
-oq tem no detalhado:
-
-1. o que tem sentido recentemente
-    1.1 Opções relacionaveis ao sintomas. É múltipla escolha, então a pessoa pode escolher
-    até dizer chega
-2. ocorreu algo recentemente?
-    2.1 Vai ter uma caixa para botar um input. Vou tentar montar um dicionario para filtrar
-
-3.
-
-oq tem no direto:
-
-1. O que está sentindo agora?
-    1.1 Quem tá no desespero não vai conseguir dizer bem, então 
 
 sintomas fisicos: 
 
@@ -53,7 +33,7 @@ Desconexão com a realidade;
 Distração ou confusão mental;
 Preocupação excessiva.
 
-fuck off
+
 
 dir1: ver quais sintomas tem fisicos
 dir2: ver quais sintomas tem psicologicos
@@ -63,7 +43,7 @@ Se real for maior:
 Se ansiedade for maior:
     dir1_2: same dir1_1
 
-dit1: Por nome cuz why not
+dit1: Por nome 
 
 dit2: Perguntar quais sintomas recentes teve fisicos (mesmo do dir1, mas ao escolher, ao lado vai aparecer
                 uma caixa com a descrição daquilo)
@@ -91,29 +71,3 @@ Dificuldade para relaxar
 Lapsos de Memória
 Medo anormal
 
-        elif nomeQuestRes.strip() == 'amino':
-            label01.config(text='AMINO CADê O MEU AML') 
-        elif nomeQuestRes.strip().lower() == 'Make' or nomeQuestRes.strip().lower() == 'make' or nomeQuestRes.strip().lower() == 'Arthur' or nomeQuestRes.strip().lower() == 'arthur':
-            label01.config(text='Huh, você não acha que deveria estar jogando Outer Wilds?')
-            janelaDet.after(3000, prosseguir_botao)
-        elif nomeQuestRes.strip().lower() == 'mason' or nomeQuestRes.strip().lower() == 'Mason' or nomeQuestRes.strip().lower() == 'MASON':
-            label01.config(text='brotah eu terminei isso tipo 4AM n aguento mais vamos ver Alien Stage')
-            janelaDet.after(3000, prosseguir_botao)
-        elif nomeQuestRes.strip().lower() == 'fam' or nomeQuestRes.strip().lower() == 'Fam' or nomeQuestRes.strip().lower() == 'family':
-            label01.config(text='fnafamily')
-            janelaDet.after(3000, prosseguir_botao)
-        elif nomeQuestRes.strip().lower() == 'Naly' or nomeQuestRes.strip().lower() == 'naly':
-            label01.config(text='oiii amor <3 como vc ta, te amoooooo')
-            janelaDet.after(3000, prosseguir_botao)
-        elif nomeQuestRes.strip().lower() == 'assf' or nomeQuestRes.strip().lower() == 'ASSF' or nomeQuestRes.strip().lower() == 'Assf':
-            label01.config(text='assf cade o uoxiton?')
-            janelaDet.after(3000, prosseguir_botao)
-        elif nomeQuestRes.strip().lower() == 'reis' or nomeQuestRes.strip().lower() == 'Reis' or nomeQuestRes.strip().lower() == 'REIS':
-            label01.config(text='reis eu fiquei tipo procrastinando esse trabalho\n só jogando silksong *cries*')
-            janelaDet.after(3000, prosseguir_botao)
-        elif nomeQuestRes.strip().lower() == 'Those' or nomeQuestRes.strip().lower() == 'those' or nomeQuestRes.strip().lower() == 'THOSE':
-            label01.config(text='Era uma ideia de design terrível')
-            janelaDet.after(3000, prosseguir_botao)
-        elif nomeQuestRes.strip().lower() == 'Aqua' or nomeQuestRes.strip().lower() == 'aqua':
-            label01.config(text='Estou na alemanha, em algum lugar')
-            janelaDet.after(3000, prosseguir_botao)
